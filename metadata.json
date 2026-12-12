@@ -1,0 +1,6 @@
+{
+  "name": "TozaMahalla",
+  "description": "O'zbekiston mahallalarida infratuzilma va ekologiya muammolarini xabar qilish, monitoring qilish va hal etish platformasi.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
